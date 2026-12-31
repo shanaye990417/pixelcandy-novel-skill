@@ -1,3 +1,5 @@
+![像素糖小说Skill](banner.jpg)
+
 # PixelCandy Novel Skill
 
 中文网文创作流水线 Skill：平台池先行、黄金三章、去 AI 味手搓感、创作记忆五件套、钩子轮换、连贯性检查。
